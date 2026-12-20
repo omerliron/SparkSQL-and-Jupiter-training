@@ -2,6 +2,8 @@
 
 Answers to the Spark SQL exercise on the Kaggle Simpsons dataset, run locally on Windows with PySpark in a Jupyter notebook.
 
+The full notebook, with all the code and outputs, is here: [SparkSQL-Simpsons.ipynb](SparkSQL-Simpsons.ipynb)
+
 ## Setup
 
 Create the Spark session:
